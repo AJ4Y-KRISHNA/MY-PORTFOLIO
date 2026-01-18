@@ -9,7 +9,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
     function typeEffect() {
         const currentRole = roles[roleIndex];
-        
+
         if (isDeleting) {
             typingText.textContent = currentRole.substring(0, charIndex - 1);
             charIndex--;
@@ -31,14 +31,14 @@ document.addEventListener('DOMContentLoaded', () => {
 
         setTimeout(typeEffect, typeSpeed);
     }
-    
-    if(typingText) typeEffect();
+
+    if (typingText) typeEffect();
 
     // Custom Cursor
     const cursorDot = document.querySelector('[data-cursor-dot]');
     const cursorOutline = document.querySelector('[data-cursor-outline]');
 
-    window.addEventListener('mousemove', function(e){
+    window.addEventListener('mousemove', function (e) {
         const posX = e.clientX;
         const posY = e.clientY;
 
@@ -56,7 +56,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const menuToggle = document.querySelector('#mobile-menu');
     const navLinks = document.querySelector('.nav-links');
 
-    if(menuToggle) {
+    if (menuToggle) {
         menuToggle.addEventListener('click', () => {
             menuToggle.classList.toggle('active');
             navLinks.classList.toggle('active');
@@ -76,7 +76,7 @@ document.addEventListener('DOMContentLoaded', () => {
         anchor.addEventListener('click', function (e) {
             e.preventDefault();
             const target = document.querySelector(this.getAttribute('href'));
-            if(target){
+            if (target) {
                 target.scrollIntoView({
                     behavior: 'smooth'
                 });
@@ -85,7 +85,7 @@ document.addEventListener('DOMContentLoaded', () => {
     });
 
     // Reveal on Scroll Animation
-    const revealElements = document.querySelectorAll('.skill-card, .project-card, .service-item, .section-title, .about-content');
+    const revealElements = document.querySelectorAll('.skill-card, .project-card, .service-item, .section-title, .about-content, .event-card');
 
     const revealOnScroll = () => {
         const windowHeight = window.innerHeight;
@@ -113,7 +113,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
     // Glitch Effect Randomization (Optional enhancement)
     const glitchTitle = document.querySelector('.glitch-title');
-    if(glitchTitle) {
+    if (glitchTitle) {
         setInterval(() => {
             const r1 = Math.random() * 10;
             const r2 = Math.random() * 10;
